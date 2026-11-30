@@ -19,7 +19,14 @@ I installed an SAP S/4HANA practice environment for SAP FICO learning and hands-
 5. Attempted to connect to the SAP system.
 6. Verified system availability.
 
-## 4. SAP FICO Practice Plan
+## 4. Connection Steps
+-go to new, click on connection
+-Click on user specified system
+-enter Description, System ID, Instance number, SAP router string, Application server
+- above details given by server provider once add these details click on net and connect
+- use credentials and login to the server
+
+## 5. SAP FICO Practice Plan
 - Company Code configuration
 - General Ledger
 - Accounts Payable
